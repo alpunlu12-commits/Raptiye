@@ -1,0 +1,51 @@
+name: Raptiye
+options:
+  bundleIdPrefix: com.eglencelimasaustu
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: tr
+  createIntermediateGroups: true
+packages:
+  Ortak:
+    path: ../Ortak
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    DEAD_CODE_STRIPPING: YES
+targets:
+  Raptiye:
+    type: application
+    platform: macOS
+    sources:
+      - path: Kaynak
+    dependencies:
+      - package: Ortak
+    info:
+      path: Destek/Info.plist
+      properties:
+        CFBundleName: Raptiye
+        CFBundleDisplayName: Raptiye
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: tr
+        LSMinimumSystemVersion: "$(MACOSX_DEPLOYMENT_TARGET)"
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: Ücretsiz ve açık kaynak.
+        NSPrincipalClass: NSApplication
+        NSDesktopFolderUsageDescription: Raptiye, panoya iğnelediğin masaüstü dosyalarının önizlemesini göstermek ve onları açmak için Masaüstü klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.
+        NSDocumentsFolderUsageDescription: Raptiye, panoya iğnelediğin belgelerin önizlemesini göstermek ve onları açmak için Belgeler klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.
+        NSDownloadsFolderUsageDescription: Raptiye, panoya iğnelediğin indirilmiş dosyaların önizlemesini göstermek ve onları açmak için İndirilenler klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.
+    settings:
+      base:
+        PRODUCT_NAME: Raptiye
+        PRODUCT_BUNDLE_IDENTIFIER: com.eglencelimasaustu.raptiye
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        COMBINE_HIDPI_IMAGES: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    scheme: {}

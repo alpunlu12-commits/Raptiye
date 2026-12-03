@@ -1,0 +1,49 @@
+﻿RAPTİYE (Windows)
+=================
+
+Masaüstünü mantar panoya çeviren küçük bir uygulama. Dosyaları, fotoğrafları,
+bağlantıları ve notları masaüstüne raptiyeyle iğnelersin.
+
+AÇMA
+----
+1. Raptiye.exe'ye çift tıkla. Kurulum gerekmez.
+2. Windows "Windows kişisel bilgisayarınızı korudu" derse: "Ek bilgi"ye,
+   sonra "Yine de çalıştır"a bas. (Uygulama imzalı olmadığı için çıkıyor.)
+3. Masaüstü mantar panoya döner. Raptiye'nin simgesi görev çubuğunun sağında,
+   saatin yanındadır (gizli simgelerde de olabilir: ^ okuna bak).
+   Panoyu kapatma, yeni not, takvim, ayarlar ve çıkış bu simgenin menüsünde.
+
+KULLANIM
+--------
+- Bir dosyayı, fotoğrafı, yazıyı ya da bağlantıyı (Gezgin'den, tarayıcıdan)
+  masaüstüne sürükleyip bırak: panoya iğnelenir.
+- Sağ alttaki malzeme kutusu: raptiye, not kağıtları, polaroid, ip ve kıskaç.
+  Tıkla ya da panoya / bir kartın üstüne sürükle.
+- Kartı tutup taşı; bırakınca raptiye batar.
+- Raptiyenin tam üstüne çift tık: raptiye sökülür, kart düşer.
+- Nota çift tık: yaz. "1. süt  2. ekmek" gibi numaralı yazarsan yapılacaklar
+  listesine döner. Esc ya da Ctrl+Enter ile bitir.
+- Polaroidin altındaki yazıya çift tık: yazıyı değiştir.
+- Ctrl basılıyken kartın köşesinden sürükle: büyüt / küçült.
+  Alt basılıyken köşeden sürükle: en-boy oranını değiştir.
+- Alt basılıyken raptiyeden sürükleyip başka bir raptiyede bırak: ip ger.
+- Sağ tık: kartın menüsü (kâğıt rengi, görünüm, tutturma, boyut, ip...).
+- Ayarlar > Pano Türü > Buzdolabı: pano buzdolabı kapısı olur, raptiyeler
+  Kız Kulesi, şehir plakası gibi hatıra mıknatıslarına döner.
+
+SORUN OLURSA
+------------
+- Mantar görünmüyorsa ya da masaüstü simgelerini örtüyorsa:
+  Ayarlar > "Mantarı duvar kağıdı olarak uygula (uyumluluk)" seçeneğini aç.
+  (Pano kapanınca eski duvar kağıdın geri gelir.)
+- Bir sorunu bildirmek için: simgenin menüsünden "Raptiye Klasörünü Aç",
+  oradaki gunluk.txt dosyasını gönder.
+- Takılırsa Görev Yöneticisi'nden "raptiye.exe"yi kapatabilirsin.
+
+KALDIRMA
+--------
+Raptiye.exe'yi sil. Pano ve ayarlar %APPDATA%\Raptiye klasöründedir,
+onu da silebilirsin. Raptiye senin dosyalarını taşımaz ya da silmez.
+
+Fontlar: Kalam, Barlow, Crimson Text, Abril Fatface, Marcellus SC, Great Vibes
+(SIL Open Font License, bkz. Font-Lisanslari-OFL.txt).

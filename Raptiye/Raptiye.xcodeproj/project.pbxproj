@@ -1,0 +1,407 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01542AC62473133833138D8A /* PanoOgesi.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFAC3021EF7FD6E85FA79FFB /* PanoOgesi.swift */; };
+		04F91C71CA49DFC4E425641D /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266C094F5AAD06269CF818A4 /* main.swift */; };
+		1288F4806D182CCA9B7B3B7A /* MalzemeKutusu.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF41911B0A55B141B3EEA033 /* MalzemeKutusu.swift */; };
+		15C03A60EA361FC2299B8F14 /* SurukleYakalayici.swift in Sources */ = {isa = PBXBuildFile; fileRef = 601BF262E056950E834710B9 /* SurukleYakalayici.swift */; };
+		2A0A72F49A7D8A9748A4E583 /* Ortak in Frameworks */ = {isa = PBXBuildFile; productRef = 6FD9746CA9F271900D91083B /* Ortak */; };
+		2AF7094701BBD513CA0C91DA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C0447EED8145750E7082265 /* Assets.xcassets */; };
+		2D0ABAEA11BCEACB308122AF /* MantarCizici.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF14D7FD77E4B69C477A5C07 /* MantarCizici.swift */; };
+		4BB3D6BFE5034CD7805504BC /* UygulamaDelegesi.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCA04950BCD9E5B20147743 /* UygulamaDelegesi.swift */; };
+		4F9F1151C0BA75F624776119 /* AyarlarGorunumu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A793E00077BB876C35D559 /* AyarlarGorunumu.swift */; };
+		70FDF76C2EA2AFB7118B25E3 /* IpKatmani.swift in Sources */ = {isa = PBXBuildFile; fileRef = D19E2C22B376F1448EB0583C /* IpKatmani.swift */; };
+		71AFC6143DA3B50B4EE4F901 /* KartCizici.swift in Sources */ = {isa = PBXBuildFile; fileRef = E680F1D68707F0D57A885A21 /* KartCizici.swift */; };
+		7E82884E572C59BA8DBD2F1A /* MantarArkaPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = B44A02077550F00814742ADF /* MantarArkaPlan.swift */; };
+		8B3E399B22DF04DB2EF0CA54 /* Sesler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B171B94BE1BC824CECD95C33 /* Sesler.swift */; };
+		98F81913965517CE29F12EB9 /* Kart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7491BB1DF958FF6C7119FA10 /* Kart.swift */; };
+		B40977B1D1C8C71D7B392019 /* PanoDenetleyici.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C9540850E830FBF80B140B /* PanoDenetleyici.swift */; };
+		B692407E186EE89CD7A8EA0F /* Miknatislar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 920D845DFF4693B55817567D /* Miknatislar.swift */; };
+		FF860455D0CBFBD358302803 /* Takvim.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC26E61FA693C07AE56A022E /* Takvim.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02A793E00077BB876C35D559 /* AyarlarGorunumu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AyarlarGorunumu.swift; sourceTree = "<group>"; };
+		266C094F5AAD06269CF818A4 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		35E1750A07D66A8A9B94FC51 /* Ortak */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Ortak; path = ../Ortak; sourceTree = SOURCE_ROOT; };
+		601BF262E056950E834710B9 /* SurukleYakalayici.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurukleYakalayici.swift; sourceTree = "<group>"; };
+		7491BB1DF958FF6C7119FA10 /* Kart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kart.swift; sourceTree = "<group>"; };
+		7C0447EED8145750E7082265 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		920D845DFF4693B55817567D /* Miknatislar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Miknatislar.swift; sourceTree = "<group>"; };
+		ADCA04950BCD9E5B20147743 /* UygulamaDelegesi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UygulamaDelegesi.swift; sourceTree = "<group>"; };
+		AF14D7FD77E4B69C477A5C07 /* MantarCizici.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MantarCizici.swift; sourceTree = "<group>"; };
+		B171B94BE1BC824CECD95C33 /* Sesler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sesler.swift; sourceTree = "<group>"; };
+		B44A02077550F00814742ADF /* MantarArkaPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MantarArkaPlan.swift; sourceTree = "<group>"; };
+		BF41911B0A55B141B3EEA033 /* MalzemeKutusu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MalzemeKutusu.swift; sourceTree = "<group>"; };
+		CFAC3021EF7FD6E85FA79FFB /* PanoOgesi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanoOgesi.swift; sourceTree = "<group>"; };
+		D19E2C22B376F1448EB0583C /* IpKatmani.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IpKatmani.swift; sourceTree = "<group>"; };
+		DC26E61FA693C07AE56A022E /* Takvim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Takvim.swift; sourceTree = "<group>"; };
+		E5C9540850E830FBF80B140B /* PanoDenetleyici.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanoDenetleyici.swift; sourceTree = "<group>"; };
+		E680F1D68707F0D57A885A21 /* KartCizici.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KartCizici.swift; sourceTree = "<group>"; };
+		EDBE9581AD66FC01D7944884 /* Raptiye.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Raptiye.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC576462C826A0DA4F276E12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A0A72F49A7D8A9748A4E583 /* Ortak in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11AAEA28E3915EE0C811340C = {
+			isa = PBXGroup;
+			children = (
+				21A0D3F73BB71E4C40CF5A0E /* Kaynak */,
+				B94145AA2756C85A2E64DB1C /* Packages */,
+				BCDAFBD44F0EA88D51A9FE31 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		21A0D3F73BB71E4C40CF5A0E /* Kaynak */ = {
+			isa = PBXGroup;
+			children = (
+				7C0447EED8145750E7082265 /* Assets.xcassets */,
+				02A793E00077BB876C35D559 /* AyarlarGorunumu.swift */,
+				D19E2C22B376F1448EB0583C /* IpKatmani.swift */,
+				7491BB1DF958FF6C7119FA10 /* Kart.swift */,
+				E680F1D68707F0D57A885A21 /* KartCizici.swift */,
+				266C094F5AAD06269CF818A4 /* main.swift */,
+				BF41911B0A55B141B3EEA033 /* MalzemeKutusu.swift */,
+				B44A02077550F00814742ADF /* MantarArkaPlan.swift */,
+				AF14D7FD77E4B69C477A5C07 /* MantarCizici.swift */,
+				920D845DFF4693B55817567D /* Miknatislar.swift */,
+				E5C9540850E830FBF80B140B /* PanoDenetleyici.swift */,
+				CFAC3021EF7FD6E85FA79FFB /* PanoOgesi.swift */,
+				B171B94BE1BC824CECD95C33 /* Sesler.swift */,
+				601BF262E056950E834710B9 /* SurukleYakalayici.swift */,
+				DC26E61FA693C07AE56A022E /* Takvim.swift */,
+				ADCA04950BCD9E5B20147743 /* UygulamaDelegesi.swift */,
+			);
+			path = Kaynak;
+			sourceTree = "<group>";
+		};
+		B94145AA2756C85A2E64DB1C /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				35E1750A07D66A8A9B94FC51 /* Ortak */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		BCDAFBD44F0EA88D51A9FE31 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EDBE9581AD66FC01D7944884 /* Raptiye.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7AFBDCBDB498F0A9A0EB31E4 /* Raptiye */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0ADCCA8BD639B323760A9F5 /* Build configuration list for PBXNativeTarget "Raptiye" */;
+			buildPhases = (
+				3155069E56DBDDDC0A4FD3DF /* Sources */,
+				A8BF4ED3B6034066F8C71204 /* Resources */,
+				AC576462C826A0DA4F276E12 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Raptiye;
+			packageProductDependencies = (
+				6FD9746CA9F271900D91083B /* Ortak */,
+			);
+			productName = Raptiye;
+			productReference = EDBE9581AD66FC01D7944884 /* Raptiye.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F58D0C4571054015FCFC8C4B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7AFBDCBDB498F0A9A0EB31E4 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 96C731D7165433EB49E7312D /* Build configuration list for PBXProject "Raptiye" */;
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				tr,
+			);
+			mainGroup = 11AAEA28E3915EE0C811340C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9F3C6A810E7AADE4A50F11B5 /* XCLocalSwiftPackageReference "../Ortak" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BCDAFBD44F0EA88D51A9FE31 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7AFBDCBDB498F0A9A0EB31E4 /* Raptiye */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A8BF4ED3B6034066F8C71204 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AF7094701BBD513CA0C91DA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3155069E56DBDDDC0A4FD3DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F9F1151C0BA75F624776119 /* AyarlarGorunumu.swift in Sources */,
+				70FDF76C2EA2AFB7118B25E3 /* IpKatmani.swift in Sources */,
+				98F81913965517CE29F12EB9 /* Kart.swift in Sources */,
+				71AFC6143DA3B50B4EE4F901 /* KartCizici.swift in Sources */,
+				1288F4806D182CCA9B7B3B7A /* MalzemeKutusu.swift in Sources */,
+				7E82884E572C59BA8DBD2F1A /* MantarArkaPlan.swift in Sources */,
+				2D0ABAEA11BCEACB308122AF /* MantarCizici.swift in Sources */,
+				B692407E186EE89CD7A8EA0F /* Miknatislar.swift in Sources */,
+				B40977B1D1C8C71D7B392019 /* PanoDenetleyici.swift in Sources */,
+				01542AC62473133833138D8A /* PanoOgesi.swift in Sources */,
+				8B3E399B22DF04DB2EF0CA54 /* Sesler.swift in Sources */,
+				15C03A60EA361FC2299B8F14 /* SurukleYakalayici.swift in Sources */,
+				FF860455D0CBFBD358302803 /* Takvim.swift in Sources */,
+				4BB3D6BFE5034CD7805504BC /* UygulamaDelegesi.swift in Sources */,
+				04F91C71CA49DFC4E425641D /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0923D198F75C47CC64CFC357 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		35463C88F73BD506692D8A3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Destek/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eglencelimasaustu.raptiye;
+				PRODUCT_NAME = Raptiye;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		AE03B082F2A02EF0D2042704 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DF85CAD3C2EB83EFE3818BB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Destek/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eglencelimasaustu.raptiye;
+				PRODUCT_NAME = Raptiye;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96C731D7165433EB49E7312D /* Build configuration list for PBXProject "Raptiye" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0923D198F75C47CC64CFC357 /* Debug */,
+				AE03B082F2A02EF0D2042704 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B0ADCCA8BD639B323760A9F5 /* Build configuration list for PBXNativeTarget "Raptiye" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35463C88F73BD506692D8A3D /* Debug */,
+				DF85CAD3C2EB83EFE3818BB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		9F3C6A810E7AADE4A50F11B5 /* XCLocalSwiftPackageReference "../Ortak" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Ortak;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6FD9746CA9F271900D91083B /* Ortak */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Ortak;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F58D0C4571054015FCFC8C4B /* Project object */;
+}

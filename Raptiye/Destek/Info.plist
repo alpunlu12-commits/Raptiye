@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>tr</string>
+	<key>CFBundleDisplayName</key>
+	<string>Raptiye</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Raptiye</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Raptiye, panoya iğnelediğin masaüstü dosyalarının önizlemesini göstermek ve onları açmak için Masaüstü klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Raptiye, panoya iğnelediğin belgelerin önizlemesini göstermek ve onları açmak için Belgeler klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Raptiye, panoya iğnelediğin indirilmiş dosyaların önizlemesini göstermek ve onları açmak için İndirilenler klasörüne erişir. Hiçbir dosyayı taşımaz ya da silmez.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Ücretsiz ve açık kaynak.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>
